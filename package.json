@@ -1,0 +1,17 @@
+{
+  "name": "nagok-m01-english-pwa",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Progressive Web App for Nakok Middle School English on Apps in Toss",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@apps-in-toss/web-framework": "^1.1.0",
+    "vite": "^6.2.0",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}
