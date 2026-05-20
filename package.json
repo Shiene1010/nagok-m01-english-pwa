@@ -4,15 +4,15 @@
   "type": "module",
   "description": "Progressive Web App for Nakok Middle School English on Apps in Toss",
   "main": "index.html",
-    "scripts": {
+  "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "build:toss": "npx toss-web-framework build || npx granite build",
-    "preview": "vite preview"
+    "build:toss": "npx @apps-in-toss/web-framework build || npx ait build",
+    "preview": "vite preview",
+    "postinstall": "npm install @apps-in-toss/web-framework@latest --save"
   },
-
   "dependencies": {
-    "@apps-in-toss/web-framework": "^1.1.0"
+    "@apps-in-toss/web-framework": "^2.6.0"
   },
   "devDependencies": {
     "vite": "^6.2.0",
